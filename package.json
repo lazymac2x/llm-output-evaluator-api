@@ -1,0 +1,13 @@
+{
+  "name": "@lazymac/llm-output-evaluator-worker",
+  "version": "1.0.0",
+  "description": "llm-output-evaluator Worker API with MCP support",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "hono": "^4.7.0"
+  }
+}

@@ -1,0 +1,6 @@
+name: llm-output-evaluator-api
+description: "LLM 출력의 품질, 정확도, 일관성을 평가하고 모델 간 성능 비교"
+version: 1
+runtime: typescript
+entry: src/index.js
+mcpPath: /mcp

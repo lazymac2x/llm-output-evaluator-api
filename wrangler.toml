@@ -1,0 +1,7 @@
+name = "llm-output-evaluator-worker"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+routes = [
+  { pattern = "api.lazy-mac.com/llm-output-evaluator/*", zone_name = "lazy-mac.com" }
+]
